@@ -1,0 +1,5 @@
+model,f1_macro,f1_weighted,accuracy
+gbm,0.9024,0.9121,0.9125
+rf,0.8944,0.9056,0.9062
+lr,0.8954,0.9065,0.907
+Stacked Ensemble (GBM+RF+LR → LR),0.9041,0.9138,0.9141
